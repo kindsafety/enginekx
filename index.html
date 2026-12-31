@@ -21,11 +21,12 @@
             overflow: hidden;
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
         }
-        .hero-img {
+        .hero-media {
             width: 100%;
-            max-height: 280px;
-            object-fit: cover;
-            background-color: #e5e7eb;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            object-fit: contain;
+            background-color: #111827;
             display: block;
         }
         .content {
@@ -125,8 +126,8 @@
 <body>
 
 <div class="container">
-    <!-- Загрузите фото конструктора в репозиторий под именем engine.jpg -->
-    <img src="engine.jpg" alt="Конструктор Двигатель V8 с электроприводом" class="hero-img" onerror="this.style.display='none'">
+    <!-- GIF-анимация 800x450 (16:9) -->
+    <img src="kx96202.gif" alt="Конструктор Двигатель V8 с моторизацией" class="hero-media" width="800" height="450" onerror="this.style.display='none'">
 
     <div class="content">
         <span class="badge">Официальное ПО • Android</span>
