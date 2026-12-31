@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приложение для конструктора Двигатель V8 (K96202)</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f2f4f8;
+            color: #1f2937;
+            line-height: 1.5;
+            padding: 20px 14px;
+        }
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+        }
+        .hero-img {
+            width: 100%;
+            max-height: 280px;
+            object-fit: cover;
+            background-color: #e5e7eb;
+            display: block;
+        }
+        .content {
+            padding: 24px 20px;
+        }
+        .badge {
+            display: inline-block;
+            background: #eff6ff;
+            color: #2563eb;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        h1 {
+            font-size: 22px;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: #111827;
+        }
+        .desc {
+            font-size: 14px;
+            color: #4b5563;
+            margin-bottom: 22px;
+        }
+        .download-btn {
+            display: block;
+            width: 100%;
+            background: linear-gradient(135deg, #16a34a, #15803d);
+            color: #ffffff;
+            text-align: center;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 700;
+            padding: 16px 20px;
+            border-radius: 14px;
+            box-shadow: 0 4px 14px rgba(22, 163, 74, 0.35);
+            transition: transform 0.1s ease;
+        }
+        .download-btn:active {
+            transform: scale(0.98);
+        }
+        .file-info {
+            text-align: center;
+            font-size: 12px;
+            color: #6b7280;
+            margin-top: 8px;
+            margin-bottom: 26px;
+        }
+        .section {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 16px;
+            margin-bottom: 16px;
+        }
+        .section h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #0f172a;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .section ol {
+            padding-left: 20px;
+            font-size: 14px;
+            color: #334155;
+        }
+        .section li {
+            margin-bottom: 8px;
+        }
+        .section li:last-child {
+            margin-bottom: 0;
+        }
+        .note {
+            font-size: 13px;
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            color: #92400e;
+            padding: 12px;
+            border-radius: 12px;
+            margin-top: 16px;
+        }
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #9ca3af;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Загрузите фото конструктора в репозиторий под именем engine.jpg -->
+    <img src="engine.jpg" alt="Конструктор Двигатель V8 с электроприводом" class="hero-img" onerror="this.style.display='none'">
+
+    <div class="content">
+        <span class="badge">Официальное ПО • Android</span>
+        <h1>Двигатель V8 с моторизацией (K96202)</h1>
+        <p class="desc">
+            Управляйте собранным 8-цилиндровым мотором прямо со смартфона! Регулируйте обороты поршней и цепной передачи, включайте LED-подсветку цилиндров и наслаждайтесь реалистичным ревом двигателя при разгоне.
+        </p>
+
+        <a href="https://github.com" class="download-btn">
+            ⬇ Скачать приложение (.apk)
+        </a>
+        <div class="file-info">Версия 0.1 • Для смартфонов на Android</div>
+
+        <div class="section">
+            <h2>📲 1. Как скачать и установить</h2>
+            <ol>
+                <li>Нажмите зеленую кнопку <b>«Скачать приложение»</b> выше.</li>
+                <li>Если браузер выдаст предупреждение <i>«Файл может быть опасным»</i>, нажмите <b>«Всё равно скачать»</b> (файл безопасен и проверен).</li>
+                <li>Откройте скачанный файл в уведомлениях телефона или в папке <b>«Загрузки»</b>.</li>
+                <li>При запросе системы разрешите установку приложений из этого источника и нажмите <b>«Установить»</b>.</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h2>🔋 2. Как включить блок питания</h2>
+            <ol>
+                <li>Перед первым запуском полностью зарядите аккумуляторный блок кабелем из комплекта (во время зарядки горит индикатор).</li>
+                <li>Убедитесь, что провода от электромотора и LED-подсветки плотно вставлены в разъемы блока.</li>
+                <li>Нажмите кнопку включения на корпусе блока — индикатор начнет мигать, сигнализируя о готовности к подключению.</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h2>🎛 3. Как подключить и управлять</h2>
+            <ol>
+                <li>Включите <b>Bluetooth</b> и <b>Геолокацию (GPS)</b> на смартфоне (это требование Android для поиска Bluetooth-устройств).</li>
+                <li>Запустите установленное приложение и нажмите на значок поиска / Bluetooth.</li>
+                <li>Выберите блок двигателя в списке — индикатор на блоке перестанет мигать и загорится ровно.</li>
+                <li>Используйте педаль газа или ползунок оборотов на экране, чтобы менять скорость работы поршней и звук мотора.</li>
+            </ol>
+        </div>
+
+        <div class="note">
+            <b>Совет:</b> Не подключайте блок двигателя через стандартные настройки Bluetooth телефона — сопряжение происходит исключительно внутри самого приложения.
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    Спасибо за покупку! Если возникли вопросы — напишите нам в чат продавца.
+</div>
+
+</body>
+</html>
